@@ -1,1 +1,1 @@
-This site will be updated once the add-on is listen on the [Mozilla Add-On Browser](https://addons.mozilla.org).
+This site will be updated once the add-on is listed on the [Mozilla Add-On Browser](https://addons.mozilla.org).
