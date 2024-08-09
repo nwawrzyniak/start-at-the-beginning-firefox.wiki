@@ -1,0 +1,1 @@
+This site will be updated once the add-on is listen on the [Mozilla Add-On Browser](addons.mozilla.org).
